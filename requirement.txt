@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+openai
+sentence-transformers
+chromadb
+pydantic
+python-dotenv
+tqdm
